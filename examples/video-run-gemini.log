@@ -1,0 +1,22 @@
+[2026-12-11T18:10:21.794475+00:00] CMD: PYTHONPATH=src python -m replayminion.cli replay --brain agent --step-size 12 --max-decisions 8
+[2026-12-11T18:10:21.794573+00:00] MODEL: Gemini gemini-3.1-flash-lite via OpenMinion (real model-backed run)
+[2026-12-11T18:13:37.084308+00:00] [+  195.3s] 
+[2026-12-11T18:13:37.084485+00:00] [+  195.3s] === ReplayMinion report · brain: openminion-agent ===
+[2026-12-11T18:13:37.084515+00:00] [+  195.3s] market SYNTH/USD seed=42 · 120 candles · 8 decisions · 3 trades
+[2026-12-11T18:13:37.084534+00:00] [+  195.3s] final equity 10228.49  return 2.28%  max drawdown 1.93%
+[2026-12-11T18:13:37.084550+00:00] [+  195.3s] buy-and-hold 10028.48  return 0.28%
+[2026-12-11T18:13:37.084568+00:00] [+  195.3s]   2026-11-02T05:00:00Z SELL    50% @ 123.89 [918017f3bb4236ae] The RSI is at 85.1, suggesting the asset is significantly overbought and likely due for a correction.
+[2026-12-11T18:13:37.084586+00:00] [+  195.3s]   2026-11-02T17:00:00Z HOLD     0% @ 126.15 [18572f2a8de98d2e] The RSI of 53.9 indicates a neutral market position, and the price is currently hovering between the 10-period and 30-period SMAs, suggesting a lack of strong directional momentum.
+[2026-12-11T18:13:37.084617+00:00] [+  195.3s]   2026-11-03T05:00:00Z BUY     25% @ 115.30 [dccfadec4513bf38] The RSI of 28.4 indicates the asset is oversold, and the price is significantly below both the 10-day and 30-day SMAs, suggesting a potential mean reversion opportunity.
+[2026-12-11T18:13:37.084634+00:00] [+  195.3s]   2026-11-03T17:00:00Z HOLD     0% @ 118.78 [4265fbc6c6693c4a] The RSI is at 52.2, which is neutral, and the price is currently between the 10-period and 30-period SMAs, suggesting a lack of a clear trend.
+[2026-12-11T18:13:37.084649+00:00] [+  195.3s]   2026-11-04T05:00:00Z HOLD     0% @ 119.09 [ea30d011e9288be9] The RSI is at 63.3, which is neutral-to-bullish, and the asset is trading above both its SMA_10 and SMA_30, indicating a stable trend, so I will maintain my current position.
+[2026-12-11T18:13:37.084664+00:00] [+  195.3s]   2026-11-04T17:00:00Z SELL    50% @ 127.44 [23fb45013b3d89dc] The RSI is at 80.6, indicating the asset is in overbought territory, and the recent strong upward move justifies locking in some gains.
+[2026-12-11T18:13:37.084679+00:00] [+  195.3s]   2026-11-05T05:00:00Z HOLD     0% @ 142.84 [4708a22bdb23d4f3] I need to evaluate the current market state first to make an informed decision; maintaining position until data is reviewed.
+[2026-12-11T18:13:37.084694+00:00] [+  195.3s]   2026-11-05T17:00:00Z HOLD     0% @ 126.66 [585679d493ffd475] Initiating market assessment before taking any position.
+[2026-12-11T18:13:37.084709+00:00] [+  195.3s] mistakes the future punished (saved to memory):
+[2026-12-11T18:13:37.084724+00:00] [+  195.3s]   - SELL at 123.89 rose 5.4% within 5 candles. Reason given: The RSI is at 85.1, suggesting the asset is significantly overbought and likely due for a correction.
+[2026-12-11T18:13:37.084739+00:00] [+  195.3s]   - SELL at 127.44 rose 4.7% within 5 candles. Reason given: The RSI is at 80.6, indicating the asset is in overbought territory, and the recent strong upward move justifies locking in some gains.
+[2026-12-11T18:13:37.084753+00:00] [+  195.3s] note: simulated replay for agent training/audit. No real orders, no profit promise.
+[2026-12-11T18:13:37.084768+00:00] [+  195.3s] memory: session recorded, 2 lesson(s) carried to the next session (.replayminion/ledger.json)
+[2026-12-11T18:13:37.084783+00:00] [+  195.3s] report written to ../video/video-run.json
+[2026-12-11T18:13:38.169337+00:00] EXIT 0 wall_time_s=196.4

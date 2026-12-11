@@ -1,0 +1,157 @@
+{
+  "symbol": "SYNTH/USD seed=42",
+  "candles": 120,
+  "decisions": 8,
+  "start_cash": 10000.0,
+  "final_equity": 10228.49,
+  "return_pct": 2.28,
+  "buy_and_hold_equity": 10028.48,
+  "buy_and_hold_return_pct": 0.28,
+  "max_drawdown_pct": 1.93,
+  "trades": 3,
+  "decision_log": [
+    {
+      "index": 29,
+      "ts": "2026-11-02T05:00:00Z",
+      "action": "SELL",
+      "size_pct": 50.0,
+      "reason": "The RSI is at 85.1, suggesting the asset is significantly overbought and likely due for a correction.",
+      "price": 123.8925,
+      "equity_after": 10000.0,
+      "hash": "918017f3bb4236ae",
+      "prev_hash": "GENESIS"
+    },
+    {
+      "index": 41,
+      "ts": "2026-11-02T17:00:00Z",
+      "action": "HOLD",
+      "size_pct": 0.0,
+      "reason": "The RSI of 53.9 indicates a neutral market position, and the price is currently hovering between the 10-period and 30-period SMAs, suggesting a lack of strong directional momentum.",
+      "price": 126.1525,
+      "equity_after": 10000.0,
+      "hash": "18572f2a8de98d2e",
+      "prev_hash": "918017f3bb4236ae"
+    },
+    {
+      "index": 53,
+      "ts": "2026-11-03T05:00:00Z",
+      "action": "BUY",
+      "size_pct": 25.0,
+      "reason": "The RSI of 28.4 indicates the asset is oversold, and the price is significantly below both the 10-day and 30-day SMAs, suggesting a potential mean reversion opportunity.",
+      "price": 115.3043,
+      "equity_after": 10000.0,
+      "hash": "dccfadec4513bf38",
+      "prev_hash": "18572f2a8de98d2e"
+    },
+    {
+      "index": 65,
+      "ts": "2026-11-03T17:00:00Z",
+      "action": "HOLD",
+      "size_pct": 0.0,
+      "reason": "The RSI is at 52.2, which is neutral, and the price is currently between the 10-period and 30-period SMAs, suggesting a lack of a clear trend.",
+      "price": 118.7788,
+      "equity_after": 10075.33,
+      "hash": "4265fbc6c6693c4a",
+      "prev_hash": "dccfadec4513bf38"
+    },
+    {
+      "index": 77,
+      "ts": "2026-11-04T05:00:00Z",
+      "action": "HOLD",
+      "size_pct": 0.0,
+      "reason": "The RSI is at 63.3, which is neutral-to-bullish, and the asset is trading above both its SMA_10 and SMA_30, indicating a stable trend, so I will maintain my current position.",
+      "price": 119.0879,
+      "equity_after": 10082.04,
+      "hash": "ea30d011e9288be9",
+      "prev_hash": "4265fbc6c6693c4a"
+    },
+    {
+      "index": 89,
+      "ts": "2026-11-04T17:00:00Z",
+      "action": "SELL",
+      "size_pct": 50.0,
+      "reason": "The RSI is at 80.6, indicating the asset is in overbought territory, and the recent strong upward move justifies locking in some gains.",
+      "price": 127.4402,
+      "equity_after": 10263.13,
+      "hash": "23fb45013b3d89dc",
+      "prev_hash": "ea30d011e9288be9"
+    },
+    {
+      "index": 101,
+      "ts": "2026-11-05T05:00:00Z",
+      "action": "HOLD",
+      "size_pct": 0.0,
+      "reason": "I need to evaluate the current market state first to make an informed decision; maintaining position until data is reviewed.",
+      "price": 142.8387,
+      "equity_after": 10430.06,
+      "hash": "4708a22bdb23d4f3",
+      "prev_hash": "23fb45013b3d89dc"
+    },
+    {
+      "index": 113,
+      "ts": "2026-11-05T17:00:00Z",
+      "action": "HOLD",
+      "size_pct": 0.0,
+      "reason": "Initiating market assessment before taking any position.",
+      "price": 126.6609,
+      "equity_after": 10254.68,
+      "hash": "585679d493ffd475",
+      "prev_hash": "4708a22bdb23d4f3"
+    }
+  ],
+  "mistakes": [
+    {
+      "ts": "2026-11-02T05:00:00Z",
+      "lesson": "SELL at 123.89 rose 5.4% within 5 candles. Reason given: The RSI is at 85.1, suggesting the asset is significantly overbought and likely due for a correction."
+    },
+    {
+      "ts": "2026-11-04T17:00:00Z",
+      "lesson": "SELL at 127.44 rose 4.7% within 5 candles. Reason given: The RSI is at 80.6, indicating the asset is in overbought territory, and the recent strong upward move justifies locking in some gains."
+    }
+  ],
+  "model_output_validation_failures": 4,
+  "validation_failures_after_tool_commit": 4,
+  "fallback_decisions": 0,
+  "approval_log": [
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "publish_report",
+      "allowed": false
+    }
+  ],
+  "publish_approved": false,
+  "published": false,
+  "openminion_session_id": "28174d1cf28d474ab0737d534894efcb",
+  "provider_config": "see .openminion/agents.json (created by openminion setup)"
+}

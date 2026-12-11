@@ -114,7 +114,11 @@ buy-and-hold on the seeded fixture). A shorter 8-decision demo run sized
 for the 1–5 minute video is recorded in
 [examples/demo-run-gemini.md](examples/demo-run-gemini.md) (8/8 decisions
 committed via tool, 0 fallbacks, publish denied, +0.81% vs +0.28%
-buy-and-hold, 2m40s wall time). Portal access was not available during
+buy-and-hold, 2m40s wall time). The exact run shown as a labelled
+timelapse in the demo video is recorded separately in
+[examples/video-run-gemini.md](examples/video-run-gemini.md) (8/8 committed,
+0 fallbacks, publish denied, +2.28% vs +0.28% buy-and-hold, 196.4s wall
+time; raw log alongside it). Portal access was not available during
 development; Portal is a one-command switch (`openminion setup --provider
 cortensor-portal --model oss-20b`) and the side-by-side comparison is the
 next recorded run we want.
