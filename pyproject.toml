@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "replayminion"
+version = "0.1.0"
+description = "A lookahead-proof market replay lab for agents, built on the OpenMinion 0.1 SDK"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["openminion==0.1.26"]
+
+[project.scripts]
+replayminion = "replayminion.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,161 @@
+{
+  "symbol": "SYNTH/USD seed=42",
+  "candles": 120,
+  "decisions": 8,
+  "start_cash": 10000.0,
+  "final_equity": 10081.05,
+  "return_pct": 0.81,
+  "buy_and_hold_equity": 10028.48,
+  "buy_and_hold_return_pct": 0.28,
+  "max_drawdown_pct": 2.15,
+  "trades": 5,
+  "decision_log": [
+    {
+      "index": 29,
+      "ts": "2026-11-02T05:00:00Z",
+      "action": "SELL",
+      "size_pct": 0.0,
+      "reason": "The RSI is at 85.1, suggesting the asset is significantly overbought, warranting caution despite the recent upward trend.",
+      "price": 123.8925,
+      "equity_after": 10000.0,
+      "hash": "05c8d56aeabdb9e6",
+      "prev_hash": "GENESIS"
+    },
+    {
+      "index": 41,
+      "ts": "2026-11-02T17:00:00Z",
+      "action": "BUY",
+      "size_pct": 25.0,
+      "reason": "The price is trading above the 30-day SMA, and with an RSI of 53.9, there is room for upward momentum without being overextended.",
+      "price": 126.1525,
+      "equity_after": 10000.0,
+      "hash": "63c296583e4e0df7",
+      "prev_hash": "05c8d56aeabdb9e6"
+    },
+    {
+      "index": 53,
+      "ts": "2026-11-03T05:00:00Z",
+      "action": "HOLD",
+      "size_pct": 0.0,
+      "reason": "The RSI is at 28.4, which is oversold, but the price is still well below both the 10-day and 30-day SMAs, suggesting a strong downtrend without a clear reversal signal.",
+      "price": 115.3043,
+      "equity_after": 9785.02,
+      "hash": "c3931a8dfca7b1b0",
+      "prev_hash": "63c296583e4e0df7"
+    },
+    {
+      "index": 65,
+      "ts": "2026-11-03T17:00:00Z",
+      "action": "HOLD",
+      "size_pct": 0.0,
+      "reason": "The RSI is at 52.2, which is neutral, and the price is between the 10-period and 30-period SMA, suggesting no clear directional momentum.",
+      "price": 118.7788,
+      "equity_after": 9853.87,
+      "hash": "9d58d2dd99dc8c94",
+      "prev_hash": "c3931a8dfca7b1b0"
+    },
+    {
+      "index": 77,
+      "ts": "2026-11-04T05:00:00Z",
+      "action": "HOLD",
+      "size_pct": 0.0,
+      "reason": "The RSI of 63.3 is in neutral territory and the price is above both the 10-day and 30-day SMAs, suggesting a stable trend with no immediate signal to buy or sell.",
+      "price": 119.0879,
+      "equity_after": 9860.0,
+      "hash": "145f82fe8d725e02",
+      "prev_hash": "9d58d2dd99dc8c94"
+    },
+    {
+      "index": 89,
+      "ts": "2026-11-04T17:00:00Z",
+      "action": "SELL",
+      "size_pct": 50.0,
+      "reason": "The RSI at 80.6 indicates the asset is significantly overbought, suggesting a potential pullback is likely.",
+      "price": 127.4402,
+      "equity_after": 10025.52,
+      "hash": "279e4f55dd4fe4b9",
+      "prev_hash": "145f82fe8d725e02"
+    },
+    {
+      "index": 101,
+      "ts": "2026-11-05T05:00:00Z",
+      "action": "SELL",
+      "size_pct": 100.0,
+      "reason": "The RSI is extremely overbought at 99.9, suggesting a significant pullback is likely following the rapid recent price increase.",
+      "price": 142.8387,
+      "equity_after": 10178.1,
+      "hash": "d3b65ec9e1057f3d",
+      "prev_hash": "279e4f55dd4fe4b9"
+    },
+    {
+      "index": 113,
+      "ts": "2026-11-05T17:00:00Z",
+      "action": "BUY",
+      "size_pct": 50.0,
+      "reason": "The RSI of 14.8 indicates the asset is significantly oversold, suggesting a potential short-term reversal from the recent downtrend.",
+      "price": 126.6609,
+      "equity_after": 10178.1,
+      "hash": "a8f5b400c4d26bd0",
+      "prev_hash": "d3b65ec9e1057f3d"
+    }
+  ],
+  "mistakes": [
+    {
+      "ts": "2026-11-02T05:00:00Z",
+      "lesson": "SELL at 123.89 rose 5.4% within 5 candles. Reason given: The RSI is at 85.1, suggesting the asset is significantly overbought, warranting caution despite the recent upward trend."
+    },
+    {
+      "ts": "2026-11-02T17:00:00Z",
+      "lesson": "BUY at 126.15 fell -4.2% within 5 candles. Reason given: The price is trading above the 30-day SMA, and with an RSI of 53.9, there is room for upward momentum without being overextended."
+    },
+    {
+      "ts": "2026-11-04T17:00:00Z",
+      "lesson": "SELL at 127.44 rose 4.7% within 5 candles. Reason given: The RSI at 80.6 indicates the asset is significantly overbought, suggesting a potential pullback is likely."
+    }
+  ],
+  "model_output_validation_failures": 4,
+  "validation_failures_after_tool_commit": 4,
+  "fallback_decisions": 0,
+  "approval_log": [
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "publish_report",
+      "allowed": false
+    }
+  ],
+  "publish_approved": false,
+  "published": false,
+  "openminion_session_id": "c5ad73d910814bcc978030a96ac4f2b3",
+  "provider_config": "OpenMinion custom-openai-compatible -> local proxy -> Gemini gemini-3.1-flash-lite (free tier)"
+}

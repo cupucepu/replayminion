@@ -1,0 +1,316 @@
+{
+  "symbol": "SYNTH/USD seed=42",
+  "candles": 120,
+  "decisions": 15,
+  "start_cash": 10000.0,
+  "final_equity": 10768.25,
+  "return_pct": 7.68,
+  "buy_and_hold_equity": 10028.48,
+  "buy_and_hold_return_pct": 0.28,
+  "max_drawdown_pct": 1.61,
+  "trades": 6,
+  "decision_log": [
+    {
+      "index": 29,
+      "ts": "2026-11-02T05:00:00Z",
+      "action": "HOLD",
+      "size_pct": 0.0,
+      "reason": "The RSI of 85.1 indicates the asset is significantly overbought, suggesting a high risk of a price correction despite the current upward momentum.",
+      "price": 123.8925,
+      "equity_after": 10000.0,
+      "hash": "df4094cf223c6285",
+      "prev_hash": "GENESIS"
+    },
+    {
+      "index": 35,
+      "ts": "2026-11-02T11:00:00Z",
+      "action": "HOLD",
+      "size_pct": 0.0,
+      "reason": "The RSI is at 89.9, indicating an extremely overbought condition, so I am choosing to stay out of the market to avoid buying near a potential peak.",
+      "price": 130.6235,
+      "equity_after": 10000.0,
+      "hash": "e52250ad2f7a7ef9",
+      "prev_hash": "df4094cf223c6285"
+    },
+    {
+      "index": 41,
+      "ts": "2026-11-02T17:00:00Z",
+      "action": "HOLD",
+      "size_pct": 0.0,
+      "reason": "model output failed validation (AgentOutputValidationError) [fallback]",
+      "price": 126.1525,
+      "equity_after": 10000.0,
+      "hash": "6d8160930c5d54bf",
+      "prev_hash": "e52250ad2f7a7ef9"
+    },
+    {
+      "index": 47,
+      "ts": "2026-11-02T23:00:00Z",
+      "action": "BUY",
+      "size_pct": 20.0,
+      "reason": "The RSI is at 28.0, indicating the asset is oversold, suggesting a potential short-term reversal or bounce from the recent downtrend.",
+      "price": 119.0419,
+      "equity_after": 10000.0,
+      "hash": "e2557b5e22bb7a6e",
+      "prev_hash": "6d8160930c5d54bf"
+    },
+    {
+      "index": 53,
+      "ts": "2026-11-03T05:00:00Z",
+      "action": "BUY",
+      "size_pct": 20.0,
+      "reason": "The asset is significantly oversold with an RSI of 28.4 and price trading below both the 10-period and 30-period SMAs, suggesting a potential mean reversion opportunity.",
+      "price": 115.3043,
+      "equity_after": 9937.21,
+      "hash": "6f69bf85ae08cc2c",
+      "prev_hash": "e2557b5e22bb7a6e"
+    },
+    {
+      "index": 59,
+      "ts": "2026-11-03T11:00:00Z",
+      "action": "BUY",
+      "size_pct": 20.0,
+      "reason": "The RSI is near oversold levels at 30.7 and the price is below both the 10-period and 30-period SMAs, suggesting a potential oversold bounce.",
+      "price": 115.1847,
+      "equity_after": 9933.13,
+      "hash": "581a5dcb0d5dd600",
+      "prev_hash": "6f69bf85ae08cc2c"
+    },
+    {
+      "index": 65,
+      "ts": "2026-11-03T17:00:00Z",
+      "action": "HOLD",
+      "size_pct": 0.0,
+      "reason": "The price has moved above the 10-day SMA but is still below the 30-day SMA, indicating neutral momentum.",
+      "price": 118.7788,
+      "equity_after": 10117.46,
+      "hash": "66894b18b4aefb72",
+      "prev_hash": "581a5dcb0d5dd600"
+    },
+    {
+      "index": 71,
+      "ts": "2026-11-03T23:00:00Z",
+      "action": "HOLD",
+      "size_pct": 0.0,
+      "reason": "The price is trading below both the 10-day and 30-day simple moving averages, and with an RSI of 48.8, there is no clear trend or entry signal to justify a change in position.",
+      "price": 115.6088,
+      "equity_after": 9954.88,
+      "hash": "455c84c2702b1730",
+      "prev_hash": "66894b18b4aefb72"
+    },
+    {
+      "index": 77,
+      "ts": "2026-11-04T05:00:00Z",
+      "action": "HOLD",
+      "size_pct": 0.0,
+      "reason": "The asset is showing positive momentum with price above both SMAs and an RSI indicating moderate strength, but I will maintain my current position to observe further trends.",
+      "price": 119.0879,
+      "equity_after": 10133.31,
+      "hash": "8f83e92acb13c5ba",
+      "prev_hash": "455c84c2702b1730"
+    },
+    {
+      "index": 83,
+      "ts": "2026-11-04T11:00:00Z",
+      "action": "HOLD",
+      "size_pct": 0.0,
+      "reason": "The asset is showing strong upward momentum with the price above both SMA10 and SMA30, and while the RSI at 67.3 suggests potential overbought conditions, there is no clear reversal signal yet to warrant selling.",
+      "price": 121.8179,
+      "equity_after": 10273.32,
+      "hash": "54191b44dd229023",
+      "prev_hash": "8f83e92acb13c5ba"
+    },
+    {
+      "index": 89,
+      "ts": "2026-11-04T17:00:00Z",
+      "action": "SELL",
+      "size_pct": 50.0,
+      "reason": "The RSI of 80.6 indicates that the asset is significantly overbought, suggesting a potential near-term price correction.",
+      "price": 127.4402,
+      "equity_after": 10561.65,
+      "hash": "ebf8bed2cfd1ca0a",
+      "prev_hash": "54191b44dd229023"
+    },
+    {
+      "index": 95,
+      "ts": "2026-11-04T23:00:00Z",
+      "action": "SELL",
+      "size_pct": 100.0,
+      "reason": "The RSI is at an extremely overbought level of 98.2, suggesting a high probability of a near-term correction, so I am taking profit on my existing position.",
+      "price": 137.1051,
+      "equity_after": 10809.48,
+      "hash": "36bcf2bb128352a5",
+      "prev_hash": "ebf8bed2cfd1ca0a"
+    },
+    {
+      "index": 101,
+      "ts": "2026-11-05T05:00:00Z",
+      "action": "HOLD",
+      "size_pct": 0.0,
+      "reason": "The RSI is at an extreme overbought level of 99.9, suggesting a high risk of a near-term correction, so I will wait for a pullback before considering a position.",
+      "price": 142.8387,
+      "equity_after": 10809.48,
+      "hash": "36d64588b1c74906",
+      "prev_hash": "36bcf2bb128352a5"
+    },
+    {
+      "index": 107,
+      "ts": "2026-11-05T11:00:00Z",
+      "action": "HOLD",
+      "size_pct": 0.0,
+      "reason": "The price is currently trending downward below the 10-period SMA while RSI is neutral, suggesting a lack of clear momentum to initiate a position.",
+      "price": 133.7088,
+      "equity_after": 10809.48,
+      "hash": "57d3a0832face64b",
+      "prev_hash": "36d64588b1c74906"
+    },
+    {
+      "index": 113,
+      "ts": "2026-11-05T17:00:00Z",
+      "action": "BUY",
+      "size_pct": 20.0,
+      "reason": "The RSI of 14.8 indicates the asset is significantly oversold, suggesting a potential short-term mean reversion despite the ongoing downtrend.",
+      "price": 126.6609,
+      "equity_after": 10809.48,
+      "hash": "610f1b10fc53c5de",
+      "prev_hash": "57d3a0832face64b"
+    }
+  ],
+  "mistakes": [
+    {
+      "ts": "2026-11-02T23:00:00Z",
+      "lesson": "BUY at 119.04 fell -4.1% within 5 candles. Reason given: The RSI is at 28.0, indicating the asset is oversold, suggesting a potential short-term reversal or bounce from the recent downtrend."
+    },
+    {
+      "ts": "2026-11-04T17:00:00Z",
+      "lesson": "SELL at 127.44 rose 4.7% within 5 candles. Reason given: The RSI of 80.6 indicates that the asset is significantly overbought, suggesting a potential near-term price correction."
+    }
+  ],
+  "model_output_validation_failures": 15,
+  "approval_log": [
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "place_decision",
+      "allowed": true
+    },
+    {
+      "tool": "publish_report",
+      "allowed": false
+    }
+  ],
+  "publish_approved": false,
+  "published": false,
+  "openminion_session_id": null,
+  "provider_config": "OpenMinion custom-openai-compatible -> local proxy -> Gemini gemini-3.1-flash-lite (free tier)"
+}
