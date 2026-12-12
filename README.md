@@ -32,6 +32,8 @@ honest:
 
 Simulated replay only: no real orders, no profit promise.
 
+**Demo video (real model-backed run, 2:08):** https://youtu.be/LuNVmZftL_A
+
 ## Quickstart (offline, zero keys)
 
 Requirements: Python 3.11+. The offline demo and tests use only the standard
